@@ -18,3 +18,5 @@ optional arguments:
 * `-c` argument: You can find a class name from the android developer documentation, you can provide the class name with wildcard pattern. NOTE: Regex is not supported
 
 * `-m` argument: The exact method name you want to trace, this is *case-sensitive* and *does not* accept wildcard/regex patterns.
+
+* If still not sure, watch the [Tutorial Video](https://www.youtube.com/watch?v=v43lvPH8D0E) here
