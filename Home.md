@@ -3,7 +3,7 @@
 Welcome to AppMon!
 ==================
 
-AppMon is an automated framework for monitoring and tampering system API calls of native iOS and Android apps (upcoming). It is based on [**Frida**](http://www.frida.re). You may call it the [**GreaseMonkey**](https://en.wikipedia.org/wiki/Greasemonkey) for native mobile apps. ;-)
+AppMon is an automated framework for monitoring and tampering system API calls of native macOS, iOS and android apps. It is based on [**Frida**](http://www.frida.re). You may call it the [**GreaseMonkey**](https://en.wikipedia.org/wiki/Greasemonkey) for native mobile apps. ;-)
 
 
 This project was only possible because of **Ole André Vadla Ravnås** and I dedicate it to him. Follow him on [**GitHub**](https://github.com/oleavr), [**Twitter**](https://twitter.com/oleavr)
