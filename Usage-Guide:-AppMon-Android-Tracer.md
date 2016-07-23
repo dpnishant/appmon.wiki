@@ -19,4 +19,4 @@ optional arguments:
 
 * `-m` argument: The exact method name you want to trace, this is *case-sensitive* and *does not* accept wildcard/regex patterns.
 
-* If still not sure, watch the [Tutorial Video](https://www.youtube.com/watch?v=v43lvPH8D0E) here
+* If still not sure, watch this [Tutorial Video](https://www.youtube.com/watch?v=v43lvPH8D0E)
