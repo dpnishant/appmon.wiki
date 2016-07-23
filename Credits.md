@@ -7,7 +7,7 @@
 
 
 
-NOTE: I have tried my best to make sure all the information here is correct, in case you find a mistake/error, please notify me with correction. I will be happy to rectify it.
+NOTE: I have tried my best to make sure all the information here is correct & up-to-date, in case you find a mistake/error, please notify me with correction. I will be happy to rectify it.
 
 
 
