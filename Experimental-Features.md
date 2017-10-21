@@ -7,7 +7,7 @@ git clone https://github.com/dpnishant/appmon
 git checkout LISTEN_MODE
 python appmon.py -mode listen
 
-curl -I "http://127.0.0.1:5000/connect/?a=Gadget&spawn=0&p=iossim&s=scripts/iOS&ls=0&report=test"
+curl "http://127.0.0.1:5000/connect/?a=Gadget&spawn=0&p=iossim&s=scripts/iOS&ls=0&report=test"
 ```
 
 
