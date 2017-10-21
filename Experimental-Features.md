@@ -2,7 +2,7 @@ Experimental Features
 =====================
 * Run AppMon Sniffer in Listen Mode (suitable for Xcode Simulator automation)
 
-```bash
+```shell
 git clone https://github.com/dpnishant/appmon
 git checkout LISTEN_MODE
 python appmon.py -mode listen
