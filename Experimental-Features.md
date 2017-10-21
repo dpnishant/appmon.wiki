@@ -1,5 +1,5 @@
-Experimental Features
-=====================
+Xcode Simulator Automation
+==========================
 * Run AppMon Sniffer in Listen Mode (suitable for Xcode Simulator automation)
 
 ```shell
